@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 474 篇（其中 44 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 476 篇（其中 46 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-11-28 11:53"};
+window.PAPERS_META = {"last_run": "2026-11-29 11:01"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13371,5 +13371,59 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-11-27",
   "doi": "10.1016/j.aquatox.2026.108087"
+ },
+ {
+  "pmid": "43103508",
+  "title": "Effects of warming on carbamazepine and sertraline toxicity in zebrafish (Danio rerio) early life stages.",
+  "author1": "Zhao",
+  "nAuthors": 7,
+  "journal": "Comp Biochem Physiol C Toxicol Pharmacol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he",
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "cv"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "hat",
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Climate warming may modify the toxicity of neuroactive pharmaceuticals to aquatic ectotherms, yet whether it amplifies,…",
+  "auto": true,
+  "added": "2026-11-29",
+  "doi": "10.1016/j.cbpc.2026.110759"
+ },
+ {
+  "pmid": "43103347",
+  "title": "Chorion status reverses the relative embryotoxicity of bare and sulfidated nanoscale zerovalent iron in zebrafish embryos.",
+  "author1": "An",
+  "nAuthors": 7,
+  "journal": "Ecotoxicol Environ Saf",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "np",
+  "polName": "纳米材料",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Surface sulfidation is widely used to enhance the remediation performance of nanoscale zerovalent iron (nZVI), yet how t…",
+  "auto": true,
+  "added": "2026-11-29",
+  "doi": "10.1016/j.ecoenv.2026.121099"
  }
 ];
