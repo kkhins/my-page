@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 476 篇（其中 46 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 479 篇（其中 49 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-11-30 11:23"};
+window.PAPERS_META = {"last_run": "2026-12-01 18:49"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13425,5 +13425,79 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-11-29",
   "doi": "10.1016/j.ecoenv.2026.121099"
+ },
+ {
+  "pmid": "43110844",
+  "title": "Artificial intelligence-guided PFAS toxicity classification using mechanism-informed integration of multi-platform data on developmental toxicity in zebrafish embryos.",
+  "author1": "Min",
+  "nAuthors": 6,
+  "journal": "J Hazard Mater",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "bh",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Per- and polyfluoroalkyl substances (PFAS) comprise thousands of substances with limited toxicological characterization,…",
+  "auto": true,
+  "added": "2026-12-01",
+  "doi": "10.1016/j.jhazmat.2026.144327"
+ },
+ {
+  "pmid": "43110838",
+  "title": "Embryonic PET microplastic exposure impairs enteric nervous system development in zebrafish and hiPSC models.",
+  "author1": "Chen",
+  "nAuthors": 16,
+  "journal": "Ecotoxicol Environ Saf",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br",
+   "gu"
+  ],
+  "dirs": [
+   "dv",
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Embryonic enteric nervous system (ENS) development relies on ordered migration, proliferation and differentiation of ent…",
+  "auto": true,
+  "added": "2026-12-01",
+  "doi": "10.1016/j.ecoenv.2026.121098"
+ },
+ {
+  "pmid": "43109124",
+  "title": "Methacrylated Carboxymethyl Cellulose as a Biobased Polymeric Emulsifier for Sustainable Pesticide Nanocapsule Formulation.",
+  "author1": "Chen",
+  "nAuthors": 9,
+  "journal": "ACS Appl Mater Interfaces",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "bh"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Conventional pesticide formulations rely heavily on petroleum-derived adjuvants, raising growing concerns about their en…",
+  "auto": true,
+  "added": "2026-12-01",
+  "doi": "10.1021/acsami.6c19561"
  }
 ];
