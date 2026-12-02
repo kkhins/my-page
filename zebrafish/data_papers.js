@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 479 篇（其中 49 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 483 篇（其中 53 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-01 18:49"};
+window.PAPERS_META = {"last_run": "2026-12-03 01:25"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13499,5 +13499,114 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-01",
   "doi": "10.1021/acsami.6c19561"
+ },
+ {
+  "pmid": "43119593",
+  "title": "Characterization of fluxapyroxad-induced cardiotoxicity in zebrafish.",
+  "author1": "Yu",
+  "nAuthors": 8,
+  "journal": "J Environ Sci (China)",
+  "year": 2027,
+  "review": false,
+  "organs": [
+   "he",
+   "mu"
+  ],
+  "dirs": [
+   "dv",
+   "cv",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】Fluxapyroxad (FLU), a widely detected succinate dehydrogenase inhibitor fungicide, poses potential cardiotoxic risks to…",
+  "auto": true,
+  "added": "2026-12-02",
+  "doi": "10.1016/j.jes.2026.105601"
+ },
+ {
+  "pmid": "43122899",
+  "title": "Paternal MC-LR Exposure Induces Multigenerational Developmental Toxicity Associated with OXPHOS Dysfunction in Zebrafish (Danio rerio).",
+  "author1": "Xiu",
+  "nAuthors": 6,
+  "journal": "J Agric Food Chem",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "bh",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "F1",
+  "stage": [
+   "hat",
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Microcystin-LR (MC-LR) has well-documented health risks for humans and wildlife; however, its multigenerational toxicolo…",
+  "auto": true,
+  "added": "2026-12-02",
+  "doi": "10.1021/acs.jafc.6c10748"
+ },
+ {
+  "pmid": "43118873",
+  "title": "Combined toxicity and mechanism of polystyrene microplastics and 2,7-dibromocarbazole to liver and brain of zebrafish.",
+  "author1": "Liu",
+  "nAuthors": 9,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li",
+   "br"
+  ],
+  "dirs": [
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Microplastics (MPs) and polyhalogenated carbazoles (PHCZs) are ubiquitous emerging aquatic pollutants, with growing conc…",
+  "auto": true,
+  "added": "2026-12-02",
+  "doi": "10.1016/j.aquatox.2026.108104"
+ },
+ {
+  "pmid": "43117437",
+  "title": "Polystyrene microplastics exacerbate microcystin-LR-induced toxicity in the gill and intestine of adult zebrafish: insights from histopathological injuries and oxidative stress.",
+  "author1": "Liang",
+  "nAuthors": 6,
+  "journal": "Ecotoxicology",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "gi",
+   "gu"
+  ],
+  "dirs": [
+   "bh",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】The coexistence of cyanotoxin, released by the cyanobacterial blooms, and micro/nanoplastic contamination in aquatic env…",
+  "auto": true,
+  "added": "2026-12-02",
+  "doi": "10.1007/s10646-026-03215-4"
  }
 ];
