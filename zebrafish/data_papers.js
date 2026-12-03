@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 483 篇（其中 53 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 485 篇（其中 55 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-03 01:25"};
+window.PAPERS_META = {"last_run": "2026-12-04 05:31"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13608,5 +13608,57 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-02",
   "doi": "10.1007/s10646-026-03215-4"
+ },
+ {
+  "pmid": "43127831",
+  "title": "Pollution Status and Ecotoxicological Effects of Bisphenol A Alternatives in Aquatic Environments: A Comprehensive Review.",
+  "author1": "Ai",
+  "nAuthors": 9,
+  "journal": "Water Environ Res",
+  "year": 2026,
+  "review": true,
+  "organs": [
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "ed"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "F1",
+  "stage": [],
+  "zh": "【自动收录·待复核】The regulatory restrictions on bisphenol A (BPA) have driven the widespread adoption of structural analogues, including…",
+  "auto": true,
+  "added": "2026-12-03",
+  "doi": "10.1002/wer.70699"
+ },
+ {
+  "pmid": "43125898",
+  "title": "Polar compounds contribute to receptor-mediated activity of crude oil water-accommodated fraction in Atlantic cod (Gadus morhua).",
+  "author1": "Míguez",
+  "nAuthors": 9,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li"
+  ],
+  "dirs": [
+   "bh",
+   "ed",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "pah",
+  "polName": "多环芳烃",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Petroleum-derived water-accommodated fractions (WAFs) contain complex mixtures of hydrocarbons and water-soluble compoun…",
+  "auto": true,
+  "added": "2026-12-03",
+  "doi": "10.1016/j.aquatox.2026.108102"
  }
 ];
