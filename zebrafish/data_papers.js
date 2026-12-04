@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 485 篇（其中 55 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 490 篇（其中 60 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-04 05:31"};
+window.PAPERS_META = {"last_run": "2026-12-04 19:01"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13660,5 +13660,140 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-03",
   "doi": "10.1016/j.aquatox.2026.108102"
+ },
+ {
+  "pmid": "43133079",
+  "title": "The zebrafish model of age-associated changes in olfaction: biphasic changes in neurobehavioral responses over life.",
+  "author1": "Shahriari",
+  "nAuthors": 7,
+  "journal": "Geroscience",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br"
+  ],
+  "dirs": [
+   "bh",
+   "ox",
+   "ag"
+  ],
+  "marks": [],
+  "polClass": "metal",
+  "polName": "重金属",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】The olfactory sense is key to the quality of life, and so its decline with advancing age is a major health concern.",
+  "auto": true,
+  "added": "2026-12-04",
+  "doi": "10.1007/s11357-026-02694-x"
+ },
+ {
+  "pmid": "43132262",
+  "title": "Toxicity of the major bioactive compounds of ayahuasca, harmine and N,N-dimethyltryptamine, during early zebrafish development.",
+  "author1": "Matias",
+  "nAuthors": 5,
+  "journal": "Chem Biol Interact",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he",
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "cv"
+  ],
+  "marks": [],
+  "polClass": "mix",
+  "polName": "混合暴露",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】The increasing prevalence of mental health disorders, including depression and anxiety, highlights the need for new ther…",
+  "auto": true,
+  "added": "2026-12-04",
+  "doi": "10.1016/j.cbi.2026.112464"
+ },
+ {
+  "pmid": "43132238",
+  "title": "Photoaging characteristics of nanoplastics with different chemical compositions and their differential developmental toxicity in zebrafish.",
+  "author1": "Wang",
+  "nAuthors": 7,
+  "journal": "NanoImpact",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "ox",
+   "ag"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "cle",
+   "lar",
+   "old"
+  ],
+  "zh": "【自动收录·待复核】Nanoplastic (NP) pollution is a widespread environmental threat, with photoaging exacerbating its ecological and toxicol…",
+  "auto": true,
+  "added": "2026-12-04",
+  "doi": "10.1016/j.impact.2026.100659"
+ },
+ {
+  "pmid": "43132159",
+  "title": "Hexafluoropropylene oxide trimer acid (HFPO-TA)-induced intestinal toxicity in zebrafish: Integrating intestinal morphology, barrier function and gut microbiota.",
+  "author1": "Liu",
+  "nAuthors": 5,
+  "journal": "Environ Pollut",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "gu"
+  ],
+  "dirs": [
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Hexafluoropropylene oxide trimer acid (HFPO-TA), an emerging alternative to perfluorooctanoic acid (PFOA), has been wide…",
+  "auto": true,
+  "added": "2026-12-04",
+  "doi": "10.1016/j.envpol.2026.129671"
+ },
+ {
+  "pmid": "43131998",
+  "title": "Metabolic dysregulation in lecithotrophic F1 zebrafish (Danio rerio) larvae following maternal nonylphenol exposure: Potential roles of lipid metabolism, insulin signaling, and mitochondrial pathways.",
+  "author1": "Samanta",
+  "nAuthors": 2,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "bh",
+   "ed"
+  ],
+  "marks": [],
+  "polClass": "edc",
+  "polName": "内分泌干扰物",
+  "gen": "",
+  "stage": [
+   "zyg",
+   "lar",
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】Nonylphenol (NP), a recognized endocrine disruptor, has been implicated in adult metabolic dysregulation, yet its interg…",
+  "auto": true,
+  "added": "2026-12-04",
+  "doi": "10.1016/j.aquatox.2026.108106"
  }
 ];
