@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 490 篇（其中 60 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 491 篇（其中 61 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-04 19:01"};
+window.PAPERS_META = {"last_run": "2026-12-05 11:37"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13795,5 +13795,34 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-04",
   "doi": "10.1016/j.aquatox.2026.108106"
+ },
+ {
+  "pmid": "43135206",
+  "title": "Embryonic Exposure to the Monoterpenes Thymol and p‑Cymene Induces Social Deficits through KDM5 Inhibition.",
+  "author1": "He",
+  "nAuthors": 10,
+  "journal": "Environ Health Perspect",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】The increasing prevalence of autism spectrum disorder (ASD) has drawn significant attention to its environmental origin.",
+  "auto": true,
+  "added": "2026-12-05",
+  "doi": "10.1021/EHP.6c00534",
+  "pmc": "PMC13832377"
  }
 ];
