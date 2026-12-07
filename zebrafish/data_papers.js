@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 491 篇（其中 61 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 493 篇（其中 63 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-06 11:11"};
+window.PAPERS_META = {"last_run": "2026-12-07 11:24"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13824,5 +13824,58 @@ window.PAPERS = [
   "added": "2026-12-05",
   "doi": "10.1021/EHP.6c00534",
   "pmc": "PMC13832377"
+ },
+ {
+  "pmid": "43143264",
+  "title": "Comparative embryotoxicity of sixteen priority polycyclic aromatic hydrocarbons in Danio rerio embryos.",
+  "author1": "Dhapola",
+  "nAuthors": 5,
+  "journal": "Comp Biochem Physiol C Toxicol Pharmacol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he"
+  ],
+  "dirs": [
+   "dv",
+   "cv"
+  ],
+  "marks": [],
+  "polClass": "pah",
+  "polName": "多环芳烃",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Polycyclic aromatic hydrocarbons (PAHs) are persistent organic pollutants (POPs).",
+  "auto": true,
+  "added": "2026-12-07",
+  "doi": "10.1016/j.cbpc.2026.110765"
+ },
+ {
+  "pmid": "43142810",
+  "title": "Species-specific toxicity and enhanced BPAF bioaccumulation under n-TiO2 co-exposure in aquatic organisms.",
+  "author1": "Li",
+  "nAuthors": 10,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "ed"
+  ],
+  "marks": [],
+  "polClass": "np",
+  "polName": "纳米材料",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Bisphenol AF (BPAF) and titanium dioxide nanoparticles (n-TiO2) commonly coexist in freshwater and marine aquatic enviro…",
+  "auto": true,
+  "added": "2026-12-07",
+  "doi": "10.1016/j.aquatox.2026.108119"
  }
 ];
