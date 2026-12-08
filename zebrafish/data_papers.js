@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 493 篇（其中 63 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 497 篇（其中 67 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-07 11:24"};
+window.PAPERS_META = {"last_run": "2026-12-08 15:39"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13877,5 +13877,116 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-07",
   "doi": "10.1016/j.aquatox.2026.108119"
+ },
+ {
+  "pmid": "43148899",
+  "title": "Comparative toxicity of antibacterial and antifungal pharmaceuticals across aquatic trophic levels.",
+  "author1": "Lou",
+  "nAuthors": 8,
+  "journal": "Comp Biochem Physiol C Toxicol Pharmacol",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "bh",
+   "ed",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Pharmaceutical contaminants in aquatic environments pose diverse risks across trophic levels, yet the comparative ecotox…",
+  "auto": true,
+  "added": "2026-12-08",
+  "doi": "10.1016/j.cbpc.2026.110766"
+ },
+ {
+  "pmid": "43148655",
+  "title": "Same Scaffold, Different Outcomes: Bisphenol A and Its Alternatives Produce Distinct Developmental and Stress-Response Phenotypes in Larval Zebrafish.",
+  "author1": "Casillo",
+  "nAuthors": 2,
+  "journal": "Environ Res",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br",
+   "ey"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "zyg",
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Widespread use of bisphenol A (BPA) has been associated with various adverse health outcomes, including increased risk o…",
+  "auto": true,
+  "added": "2026-12-08",
+  "doi": "10.1016/j.envres.2026.126364"
+ },
+ {
+  "pmid": "43148328",
+  "title": "Ecotoxicological effects of organic UV filters on terrestrial and aquatic animals: Toxicity patterns and integrated mechanisms.",
+  "author1": "Tang",
+  "nAuthors": 1,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": true,
+  "organs": [
+   "li",
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "ed"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "F1",
+  "stage": [],
+  "zh": "【自动收录·待复核】Organic ultraviolet filters (OUVFs) are widely used in sunscreens and personal-care products and are increasingly recogn…",
+  "auto": true,
+  "added": "2026-12-08",
+  "doi": "10.1016/j.aquatox.2026.108120"
+ },
+ {
+  "pmid": "43144730",
+  "title": "Chronic dietary bisphenol A exposure disrupts multiple neurobehavioral domains and affects markers of neuronal function in adult zebrafish.",
+  "author1": "Ferreira",
+  "nAuthors": 8,
+  "journal": "Neurotoxicology",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "ed"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】Bisphenol A (BPA) is a widespread endocrine-disrupting chemical associated with disturbances in neural function and beha…",
+  "auto": true,
+  "added": "2026-12-08",
+  "doi": "10.1016/j.neuro.2026.103619"
  }
 ];
