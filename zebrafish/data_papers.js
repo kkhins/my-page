@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 497 篇（其中 67 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 502 篇（其中 72 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-09 14:42"};
+window.PAPERS_META = {"last_run": "2026-12-10 18:22"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -13988,5 +13988,141 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-08",
   "doi": "10.1016/j.neuro.2026.103619"
+ },
+ {
+  "pmid": "43156374",
+  "title": "Antigenic PLGA nanoparticles modulate innate immune responses in Danio rerio larvae.",
+  "author1": "Baburajan",
+  "nAuthors": 6,
+  "journal": "Comp Immunol Rep",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "np",
+  "polName": "纳米材料",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】The development of safe and effective immunomodulatory nanoplatforms is critical for advancing next-generation antimicro…",
+  "auto": true,
+  "added": "2026-12-10",
+  "doi": "10.1016/j.cirep.2026.200314",
+  "pmc": "PMC13587049"
+ },
+ {
+  "pmid": "43155938",
+  "title": "Identification of Sensitive Concentration-Associated Pathways and Cells in Zebrafish Gills upon Sunscreen-Derived Microplastic Exposure.",
+  "author1": "Chen",
+  "nAuthors": 2,
+  "journal": "Environ Sci Technol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "gi"
+  ],
+  "dirs": [
+   "dv",
+   "ox",
+   "ag"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "old"
+  ],
+  "zh": "【自动收录·待复核】Microplastic (MP) pollution poses increasing threats to aquatic organisms, yet risk thresholds remain poorly defined bec…",
+  "auto": true,
+  "added": "2026-12-10",
+  "doi": "10.1021/acs.est.6c07886"
+ },
+ {
+  "pmid": "43154912",
+  "title": "Corrigendum to \"Pyridoxine and valproic acid co-exposure induces ER-mediated calcium dysregulation and cardiac toxicity in zebrafish\" [Chem.-Biol. Interact. 438, (2026), 112314].",
+  "author1": "Chen",
+  "nAuthors": 11,
+  "journal": "Chem Biol Interact",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he"
+  ],
+  "dirs": [
+   "cv"
+  ],
+  "marks": [],
+  "polClass": "mix",
+  "polName": "混合暴露",
+  "gen": "",
+  "stage": [],
+  "zh": "",
+  "auto": true,
+  "added": "2026-12-10",
+  "doi": "10.1016/j.cbi.2026.112457"
+ },
+ {
+  "pmid": "43154414",
+  "title": "Environmental level of nickel induces developmental toxicity and cardiotoxicity in zebrafish embryos by triggering oxidative stress, apoptotic response and Wnt pathways.",
+  "author1": "Yan",
+  "nAuthors": 8,
+  "journal": "Comp Biochem Physiol C Toxicol Pharmacol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he"
+  ],
+  "dirs": [
+   "dv",
+   "cv",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "metal",
+  "polName": "重金属",
+  "gen": "",
+  "stage": [
+   "zyg",
+   "hat"
+  ],
+  "zh": "【自动收录·待复核】Nickel (Ni) is a ubiquitous aquatic heavy metal pollutant closely associated with adverse cardiovascular and development…",
+  "auto": true,
+  "added": "2026-12-10",
+  "doi": "10.1016/j.cbpc.2026.110767"
+ },
+ {
+  "pmid": "43154116",
+  "title": "Chrysin acts as a spermatoprotective substance in zebrafish (Danio rerio) exposed to secondary microplastics.",
+  "author1": "Fernandes",
+  "nAuthors": 5,
+  "journal": "Ecotoxicol Environ Saf",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "go"
+  ],
+  "dirs": [
+   "rp",
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】Microplastics (MPs) represent an emerging global threat, with serious impacts on the health of various species.",
+  "auto": true,
+  "added": "2026-12-10",
+  "doi": "10.1016/j.ecoenv.2026.121162"
  }
 ];
