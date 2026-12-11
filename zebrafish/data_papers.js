@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 502 篇（其中 72 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 504 篇（其中 74 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-10 18:22"};
+window.PAPERS_META = {"last_run": "2026-12-11 19:32"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14124,5 +14124,61 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-10",
   "doi": "10.1016/j.ecoenv.2026.121162"
+ },
+ {
+  "pmid": "43166389",
+  "title": "Microcystin-LR modifies benzo[a]pyrene-induced developmental toxicity through coordinated transcriptomic and post-transcriptional responses in zebrafish embryos.",
+  "author1": "Fan",
+  "nAuthors": 8,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he",
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "cv",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "pah",
+  "polName": "多环芳烃",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Cyanobacterial toxins and polycyclic aromatic hydrocarbons can co-occur in eutrophic waters influenced by anthropogenic…",
+  "auto": true,
+  "added": "2026-12-11",
+  "doi": "10.1016/j.aquatox.2026.108123"
+ },
+ {
+  "pmid": "43166204",
+  "title": "Neurobiological responses to polystyrene nanoplastic exposure in zebrafish and cultured hippocampal neurons.",
+  "author1": "Yeo",
+  "nAuthors": 17,
+  "journal": "Ecotoxicol Environ Saf",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br"
+  ],
+  "dirs": [
+   "bh",
+   "ox",
+   "ag"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "adu",
+   "old"
+  ],
+  "zh": "【自动收录·待复核】The widespread environmental occurrence of microplastics and nanoplastics has raised concerns regarding their potential…",
+  "auto": true,
+  "added": "2026-12-11",
+  "doi": "10.1016/j.ecoenv.2026.121167"
  }
 ];
