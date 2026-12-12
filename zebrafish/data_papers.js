@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 504 篇（其中 74 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 507 篇（其中 77 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-11 19:32"};
+window.PAPERS_META = {"last_run": "2026-12-12 19:50"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14180,5 +14180,82 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-11",
   "doi": "10.1016/j.ecoenv.2026.121167"
+ },
+ {
+  "pmid": "43175651",
+  "title": "Anserine-Loaded Chitooligosaccharide Nanoparticles: Physicochemical Characterization, Antioxidant Properties, and Preliminary Toxicity Assessment in Zebrafish (Danio rerio).",
+  "author1": "Piyaphan",
+  "nAuthors": 7,
+  "journal": "Polymers (Basel)",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "bh",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "np",
+  "polName": "纳米材料",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Anserine (β-alanyl-3-methyl-L-histidine; ANS) is a bioactive dipeptide with antioxidant properties; however, its potenti…",
+  "auto": true,
+  "added": "2026-12-12",
+  "doi": "10.3390/polym18233001"
+ },
+ {
+  "pmid": "43175058",
+  "title": "Dietary Coexposure to Bisphenol S and Micro- and Nanoplastics: Potential Evidence for Interactions Along the Gut-Liver Axis.",
+  "author1": "Sakr",
+  "nAuthors": 5,
+  "journal": "Nutrients",
+  "year": 2026,
+  "review": true,
+  "organs": [
+   "li",
+   "gu"
+  ],
+  "dirs": [
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Bisphenol S (BPS), a widely used alternative to bisphenol A, and micro- and nanoplastics (MNPs) are dietary contaminants…",
+  "auto": true,
+  "added": "2026-12-12",
+  "doi": "10.3390/nu18234095"
+ },
+ {
+  "pmid": "43173140",
+  "title": "Development of a pH-responsive pyraclostrobin nanofungicide and evaluation of its antifungal activity and nontarget safety.",
+  "author1": "Wang",
+  "nAuthors": 8,
+  "journal": "Pest Manag Sci",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li",
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Tobacco (Nicotiana tabacum) production is threatened by tobacco brown spot caused by Alternaria alternata.",
+  "auto": true,
+  "added": "2026-12-12",
+  "doi": "10.1002/ps.71580"
  }
 ];
