@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 507 篇（其中 77 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 509 篇（其中 79 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-13 17:38"};
+window.PAPERS_META = {"last_run": "2026-12-14 17:58"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14257,5 +14257,63 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-12",
   "doi": "10.1002/ps.71580"
+ },
+ {
+  "pmid": "43181248",
+  "title": "Comparative neurotoxic responses to surface charge-modified polystyrene microplastics in zebrafish larvae: associations with mitochondrial and metabolic alterations.",
+  "author1": "Zhang",
+  "nAuthors": 12,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Surface charge-modified microplastics (MPs) are increasingly used in biomedical and industrial applications, yet their p…",
+  "auto": true,
+  "added": "2026-12-14",
+  "doi": "10.1016/j.aquatox.2026.108127"
+ },
+ {
+  "pmid": "43180963",
+  "title": "Comparative acute toxicity assessment of methanolic and chloroformic extracts from Nannochloropsis oceanica in zebrafish embryos and larvae.",
+  "author1": "de Aguiar",
+  "nAuthors": 11,
+  "journal": "J Toxicol Environ Health A",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br",
+   "ey"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "hat",
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】The marine microalga Nannochloropsis oceanica is a promising source of bioactive compounds, including polyunsaturated fa…",
+  "auto": true,
+  "added": "2026-12-14",
+  "doi": "10.1080/15287394.2026.2775048"
  }
 ];
