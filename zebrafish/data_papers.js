@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 509 篇（其中 79 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 510 篇（其中 80 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-14 17:58"};
+window.PAPERS_META = {"last_run": "2026-12-15 23:59"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14315,5 +14315,35 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-14",
   "doi": "10.1080/15287394.2026.2775048"
+ },
+ {
+  "pmid": "43186629",
+  "title": "Chronic exposure to environmentally relevant concentrations of 6PPDQ alters anxiety-like behaviors, GABAergic neurochemicals, and xenobiotic biotransformation in adult zebrafish.",
+  "author1": "Jin",
+  "nAuthors": 8,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li",
+   "br",
+   "go"
+  ],
+  "dirs": [
+   "bh",
+   "ed",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "edc",
+  "polName": "内分泌干扰物",
+  "gen": "",
+  "stage": [
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】N-(1,3-dimethylbutyl)-N'-phenyl-p-phenylenediamine quinone (6PPDQ), a tire-derived transformation product, has emerged a…",
+  "auto": true,
+  "added": "2026-12-15",
+  "doi": "10.1016/j.aquatox.2026.108124"
  }
 ];
