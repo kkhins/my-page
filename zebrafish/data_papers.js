@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 510 篇（其中 80 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 512 篇（其中 82 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-15 23:59"};
+window.PAPERS_META = {"last_run": "2026-12-16 17:49"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14345,5 +14345,59 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-15",
   "doi": "10.1016/j.aquatox.2026.108124"
+ },
+ {
+  "pmid": "43191027",
+  "title": "Gut microbiome disruption is associated with altered hepatic gene expression during acute azoxystrobin exposure.",
+  "author1": "Duan",
+  "nAuthors": 8,
+  "journal": "mSystems",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li",
+   "br",
+   "gu"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Azoxystrobin (AZO) is a widely used fungicide that has been associated with reproductive, neurological, and developmenta…",
+  "auto": true,
+  "added": "2026-12-16",
+  "doi": "10.1128/msystems.01505-26"
+ },
+ {
+  "pmid": "43190488",
+  "title": "Semifield Larvicidal Efficacy and Preliminary Ecotoxicological Assessment of a Microencapsulated Curcumin Formulation under Sunlight.",
+  "author1": "Garbuio",
+  "nAuthors": 7,
+  "journal": "Environ Sci Technol",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "bh",
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Vector-borne diseases remain a major global health challenge, while conventional insecticide-based control strategies ar…",
+  "auto": true,
+  "added": "2026-12-16",
+  "doi": "10.1021/acs.est.6c08825"
  }
 ];
