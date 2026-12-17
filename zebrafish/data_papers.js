@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 512 篇（其中 82 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 513 篇（其中 83 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-16 17:49"};
+window.PAPERS_META = {"last_run": "2026-12-17 10:19"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14399,5 +14399,30 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-16",
   "doi": "10.1021/acs.est.6c08825"
+ },
+ {
+  "pmid": "43195136",
+  "title": "No behavioural effects of 24-hour 6PPD-quinone exposure in adult zebrafish (Danio rerio).",
+  "author1": "Harper",
+  "nAuthors": 8,
+  "journal": "Front Behav Neurosci",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "bh"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】Tire wear particles (TWPs) are an emergent class of microplastic pollution with numerous potential toxic by-products.",
+  "auto": true,
+  "added": "2026-12-17",
+  "doi": "10.3389/fnbeh.2026.1922316",
+  "pmc": "PMC13870107"
  }
 ];
