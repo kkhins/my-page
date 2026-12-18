@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 513 篇（其中 83 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 514 篇（其中 84 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-17 10:19"};
+window.PAPERS_META = {"last_run": "2026-12-18 09:28"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14424,5 +14424,33 @@ window.PAPERS = [
   "added": "2026-12-17",
   "doi": "10.3389/fnbeh.2026.1922316",
   "pmc": "PMC13870107"
+ },
+ {
+  "pmid": "43202080",
+  "title": "Venom in isolation: extreme potency of the world's only lake-dwelling sea snake (Hydrophis semperi).",
+  "author1": "Magdalaga",
+  "nAuthors": 11,
+  "journal": "J Venom Anim Toxins Incl Trop Dis",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li",
+   "br"
+  ],
+  "dirs": [
+   "bh",
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "metal",
+  "polName": "重金属",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Numerous studies have explored the venom of Hydrophis sea snakes, yet the species Hydrophis semperi - the world's only l…",
+  "auto": true,
+  "added": "2026-12-18",
+  "doi": "10.1590/1678-9199-JVATITD-2026-0015",
+  "pmc": "PMC13876362"
  }
 ];
