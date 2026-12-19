@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 514 篇（其中 84 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 516 篇（其中 86 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-18 09:28"};
+window.PAPERS_META = {"last_run": "2026-12-19 09:14"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14452,5 +14452,56 @@ window.PAPERS = [
   "added": "2026-12-18",
   "doi": "10.1590/1678-9199-JVATITD-2026-0015",
   "pmc": "PMC13876362"
+ },
+ {
+  "pmid": "43206126",
+  "title": "Short-Term Acetamiprid Exposure Increases Whole-Body 8-Hydroxy-2'-deoxyguanosine in Adult Zebrafish (Danio rerio): An LC-MS/MS-Based Assessment of Oxidative DNA Damage.",
+  "author1": "Koçak",
+  "nAuthors": 7,
+  "journal": "J Appl Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】Acetamiprid (ACE) is a highly water-soluble neonicotinoid insecticide that remains approved in the European Union, yet i…",
+  "auto": true,
+  "added": "2026-12-19",
+  "doi": "10.1002/jat.70547"
+ },
+ {
+  "pmid": "43205013",
+  "title": "Unraveling the multi-system collaborative detoxification mechanism of copper by Weizmannia coagulans XY2: From molecular regulation to in vivo protection in zebrafish.",
+  "author1": "Gao",
+  "nAuthors": 4,
+  "journal": "J Hazard Mater",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "bh",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "metal",
+  "polName": "重金属",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Copper contamination threatens aquatic organism health and ecological safety.",
+  "auto": true,
+  "added": "2026-12-19",
+  "doi": "10.1016/j.jhazmat.2026.144503"
  }
 ];
