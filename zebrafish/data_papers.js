@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 516 篇（其中 86 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 518 篇（其中 88 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-20 08:53"};
+window.PAPERS_META = {"last_run": "2026-12-21 09:13"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14503,5 +14503,61 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-19",
   "doi": "10.1016/j.jhazmat.2026.144503"
+ },
+ {
+  "pmid": "43216448",
+  "title": "Non-additive transcriptomic responses and aggravated hepatic injury in juvenile zebrafish co-exposed to cadmium and strontium.",
+  "author1": "Zhang",
+  "nAuthors": 8,
+  "journal": "Aquat Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li",
+   "he",
+   "mu"
+  ],
+  "dirs": [
+   "cv",
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "metal",
+  "polName": "重金属",
+  "gen": "",
+  "stage": [
+   "juv"
+  ],
+  "zh": "【自动收录·待复核】Cadmium (Cd) and strontium (Sr) often co-occur in aquatic environments impacted by mining and industrial effluents, yet…",
+  "auto": true,
+  "added": "2026-12-21",
+  "doi": "10.1016/j.aquatox.2026.108134"
+ },
+ {
+  "pmid": "43216445",
+  "title": "Waterborne exposure to antimicrobial octhilinone is associated with intestinal dysbiosis and intestinal barrier damage in zebrafish.",
+  "author1": "Liu",
+  "nAuthors": 6,
+  "journal": "Ecotoxicol Environ Saf",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "gu"
+  ],
+  "dirs": [
+   "bh",
+   "ed",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "edc",
+  "polName": "内分泌干扰物",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Human and animal exposure to isothiazolinone antimicrobials has raised widespread concern.",
+  "auto": true,
+  "added": "2026-12-21",
+  "doi": "10.1016/j.ecoenv.2026.121207"
  }
 ];
