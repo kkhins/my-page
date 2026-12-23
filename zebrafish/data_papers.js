@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 518 篇（其中 88 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 521 篇（其中 91 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-22 11:18"};
+window.PAPERS_META = {"last_run": "2026-12-23 10:15"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14559,5 +14559,84 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-21",
   "doi": "10.1016/j.ecoenv.2026.121207"
+ },
+ {
+  "pmid": "43226785",
+  "title": "Biopolymer-Based Nanodelivery of Thifensulfuron-Methyl Improves Weed Control in Maize-Soybean Intercropping.",
+  "author1": "Liu",
+  "nAuthors": 11,
+  "journal": "J Agric Food Chem",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li"
+  ],
+  "dirs": [
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "np",
+  "polName": "纳米材料",
+  "gen": "",
+  "stage": [
+   "old"
+  ],
+  "zh": "【自动收录·待复核】Amaranthus retroflexus is a problematic broadleaf weed in maize-soybean strip intercropping, where weed control must bal…",
+  "auto": true,
+  "added": "2026-12-23",
+  "doi": "10.1021/acs.jafc.6c12429"
+ },
+ {
+  "pmid": "43224868",
+  "title": "Combined Exposure to Aflatoxin B1 and Ustiloxin A Exacerbates Developmental Toxicity and Systemic Metabolic Disruption in Zebrafish.",
+  "author1": "Hou",
+  "nAuthors": 8,
+  "journal": "J Agric Food Chem",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "gu",
+   "ey"
+  ],
+  "dirs": [
+   "dv",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "mix",
+  "polName": "混合暴露",
+  "gen": "",
+  "stage": [
+   "hat"
+  ],
+  "zh": "【自动收录·待复核】Aflatoxin B1 (AFB1) and ustiloxin A (UA) are mycotoxins commonly detected in rice, raising concern about their potential…",
+  "auto": true,
+  "added": "2026-12-23",
+  "doi": "10.1021/acs.jafc.6c14756"
+ },
+ {
+  "pmid": "43223511",
+  "title": "Acute High Dose Vitamin D3 Pre-exposure Sensitizes Zebrafish Larvae (Danio rerio) to Bacterial Endotoxin: A Transcriptome Study.",
+  "author1": "Leuschner",
+  "nAuthors": 8,
+  "journal": "Food Chem Toxicol",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "ed"
+  ],
+  "marks": [],
+  "polClass": "mix",
+  "polName": "混合暴露",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Vitamin D3 (VD3) plays a critical role in immunoregulation but can be deleterious at high doses.",
+  "auto": true,
+  "added": "2026-12-23",
+  "doi": "10.1016/j.fct.2026.116579"
  }
 ];
