@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 521 篇（其中 91 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 522 篇（其中 92 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-23 10:15"};
+window.PAPERS_META = {"last_run": "2026-12-24 10:32"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14638,5 +14638,36 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-23",
   "doi": "10.1016/j.fct.2026.116579"
+ },
+ {
+  "pmid": "43228073",
+  "title": "Impact of Biodegradable Agricultural Mulching Film Leachates on Thyroid Function and Neurodevelopment in Zebrafish Larvae.",
+  "author1": "Salmaddiina",
+  "nAuthors": 4,
+  "journal": "Environ Res",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br",
+   "ey",
+   "th"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "ed"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "zyg",
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Biodegradable mulching films, such as polybutylene adipate terephthalate (PBAT) and polylactic acid (PLA), are being rap…",
+  "auto": true,
+  "added": "2026-12-24",
+  "doi": "10.1016/j.envres.2026.126498"
  }
 ];
