@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 523 篇（其中 93 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 525 篇（其中 95 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-25 10:30"};
+window.PAPERS_META = {"last_run": "2026-12-26 10:17"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14695,5 +14695,62 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-25",
   "doi": "10.3390/nano16241649"
+ },
+ {
+  "pmid": "43241009",
+  "title": "Integrated multi-omics reveals metabolic disruption underlying visual impairment induced by Bisphenol S in early life stages of zebrafish.",
+  "author1": "Shi",
+  "nAuthors": 6,
+  "journal": "J Environ Sci (China)",
+  "year": 2027,
+  "review": false,
+  "organs": [
+   "br",
+   "ey"
+  ],
+  "dirs": [
+   "dv",
+   "bh"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Bisphenol S (BPS) exposure has been reported to impair eye development and nervous system function, but its underlying m…",
+  "auto": true,
+  "added": "2026-12-26",
+  "doi": "10.1016/j.jes.2026.04.008"
+ },
+ {
+  "pmid": "43240844",
+  "title": "Exposure to polystyrene nanoplastics impairs neurodevelopment and induces anxiety-like behavior.",
+  "author1": "Liu",
+  "nAuthors": 10,
+  "journal": "Environ Pollut",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "br"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "zyg",
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Polystyrene nanoplastics (PS-NPs) are emerging environmental contaminants of increasing concern due to their potential r…",
+  "auto": true,
+  "added": "2026-12-26",
+  "doi": "10.1016/j.envpol.2026.129815"
  }
 ];
