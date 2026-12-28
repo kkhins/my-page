@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 526 篇（其中 96 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 527 篇（其中 97 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-27 09:27"};
+window.PAPERS_META = {"last_run": "2026-12-28 10:05"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14780,5 +14780,35 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-27",
   "doi": "10.1016/j.cbpc.2026.110778"
+ },
+ {
+  "pmid": "43243166",
+  "title": "Short-chain PFAS Perfluorohexanoic acid exposure is associated with vascular changes and oxidative and immune-associated responses in zebrafish larvae.",
+  "author1": "Hong",
+  "nAuthors": 9,
+  "journal": "Toxicol Appl Pharmacol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he"
+  ],
+  "dirs": [
+   "dv",
+   "cv",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "zyg",
+   "lar",
+   "old"
+  ],
+  "zh": "【自动收录·待复核】Short-chain per- and polyfluoroalkyl substances (PFAS) are increasingly used as alternatives to legacy compounds, but th…",
+  "auto": true,
+  "added": "2026-12-28",
+  "doi": "10.1016/j.taap.2026.118156"
  }
 ];
