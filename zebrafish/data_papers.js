@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 527 篇（其中 97 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 529 篇（其中 99 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-28 10:05"};
+window.PAPERS_META = {"last_run": "2026-12-29 12:12"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14810,5 +14810,65 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-28",
   "doi": "10.1016/j.taap.2026.118156"
+ },
+ {
+  "pmid": "43246656",
+  "title": "A systematic review of glyphosate and glyphosate-based herbicides as endocrine disruptors in fish.",
+  "author1": "Goswami",
+  "nAuthors": 5,
+  "journal": "Front Endocrinol (Lausanne)",
+  "year": 2026,
+  "review": true,
+  "organs": [
+   "li",
+   "br",
+   "gi"
+  ],
+  "dirs": [
+   "dv",
+   "cv",
+   "ed"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [
+   "lar",
+   "juv",
+   "adu"
+  ],
+  "zh": "【自动收录·待复核】Glyphosate (GLP) and glyphosate-based herbicides (GBHs) are widely used in agriculture.",
+  "auto": true,
+  "added": "2026-12-29",
+  "doi": "10.3389/fendo.2026.2009613",
+  "pmc": "PMC13911670"
+ },
+ {
+  "pmid": "43243848",
+  "title": "Persistent reproductive toxicity and DNA methylation dysregulation in zebrafish (Danio rerio) following exposure to sodium p-perfluorous nonenoxybenzene sulfonate.",
+  "author1": "Ren",
+  "nAuthors": 8,
+  "journal": "Comp Biochem Physiol C Toxicol Pharmacol",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "li",
+   "go"
+  ],
+  "dirs": [
+   "dv",
+   "ed",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Sodium p-perfluorous nonenoxybenzene sulfonate (OBS) has been ubiquitously detected in aquatic environments.",
+  "auto": true,
+  "added": "2026-12-29",
+  "doi": "10.1016/j.cbpc.2026.110773"
  }
 ];
