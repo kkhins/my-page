@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 529 篇（其中 99 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 531 篇（其中 101 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-29 12:12"};
+window.PAPERS_META = {"last_run": "2026-12-30 10:40"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14870,5 +14870,51 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-29",
   "doi": "10.1016/j.cbpc.2026.110773"
+ },
+ {
+  "pmid": "43251380",
+  "title": "Corrigendum to 'Quantifying the Impact of Nanoplastics and Natural Particles on Copper Accumulation and Distribution in Zebrafish: Coupling In Vivo Tests with Toxicokinetic Modeling' [Environ. Pollut. 390 (2025) 127558].",
+  "author1": "Luo",
+  "nAuthors": 7,
+  "journal": "Environ Pollut",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [],
+  "zh": "",
+  "auto": true,
+  "added": "2026-12-30",
+  "doi": "10.1016/j.envpol.2026.129805"
+ },
+ {
+  "pmid": "43250885",
+  "title": "Comparative toxicity profiles of pyrethroids and their transformation products across AChE, SH-SY5Y cells, and zebrafish.",
+  "author1": "Lee",
+  "nAuthors": 5,
+  "journal": "Comp Biochem Physiol C Toxicol Pharmacol",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "ox",
+   "mt"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Pyrethroid transformation can generate products with distinct toxicity profiles, yet their toxicological effects are oft…",
+  "auto": true,
+  "added": "2026-12-30",
+  "doi": "10.1016/j.cbpc.2026.110779"
  }
 ];
