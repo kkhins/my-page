@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 531 篇（其中 101 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 533 篇（其中 103 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-30 10:40"};
+window.PAPERS_META = {"last_run": "2026-12-31 10:35"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14916,5 +14916,64 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-30",
   "doi": "10.1016/j.cbpc.2026.110779"
+ },
+ {
+  "pmid": "43254357",
+  "title": "Europium-doped polystyrene nanoplastics reveal sublethal behavioural changes and species-specific sensitivity in Daphnia magna and Danio rerio.",
+  "author1": "Perc",
+  "nAuthors": 7,
+  "journal": "Environ Pollut",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "gu"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "rp"
+  ],
+  "marks": [],
+  "polClass": "plas",
+  "polName": "微塑料",
+  "gen": "",
+  "stage": [
+   "hat",
+   "lar",
+   "old"
+  ],
+  "zh": "【自动收录·待复核】The increasing occurrence of nanoplastics in aquatic environments raises concerns regarding their biological effects, wh…",
+  "auto": true,
+  "added": "2026-12-31",
+  "doi": "10.1016/j.envpol.2026.129841"
+ },
+ {
+  "pmid": "43253614",
+  "title": "Comparative ecotoxicological assessment of different ivermectin formulations in zebrafish (Danio rerio) embryos.",
+  "author1": "Camargo Mitne",
+  "nAuthors": 10,
+  "journal": "J Environ Sci Health A Tox Hazard Subst Environ Eng",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "cv"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "zyg",
+   "hat"
+  ],
+  "zh": "【自动收录·待复核】The increasing detection of pharmaceuticals in aquatic environments has raised concern about their ecotoxicological impa…",
+  "auto": true,
+  "added": "2026-12-31",
+  "doi": "10.1080/10934529.2026.2784117"
  }
 ];
