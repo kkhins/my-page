@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 533 篇（其中 103 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 534 篇（其中 104 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2026-12-31 10:35"};
+window.PAPERS_META = {"last_run": "2027-01-01 10:41"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14975,5 +14975,29 @@ window.PAPERS = [
   "auto": true,
   "added": "2026-12-31",
   "doi": "10.1080/10934529.2026.2784117"
+ },
+ {
+  "pmid": "43262606",
+  "title": "Product Context Reframes Aquatic Toxicity and Structural Alerts of Pesticides.",
+  "author1": "Wang",
+  "nAuthors": 9,
+  "journal": "Environ Sci Technol",
+  "year": 2026,
+  "review": false,
+  "organs": [],
+  "dirs": [
+   "dv",
+   "bh",
+   "ox"
+  ],
+  "marks": [],
+  "polClass": "pest",
+  "polName": "农药",
+  "gen": "",
+  "stage": [],
+  "zh": "【自动收录·待复核】Differences in toxicity between pesticide formulations and their active ingredients complicate product-level hazard asse…",
+  "auto": true,
+  "added": "2027-01-01",
+  "doi": "10.1021/acs.est.6c09009"
  }
 ];
