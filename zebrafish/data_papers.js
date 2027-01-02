@@ -1,8 +1,8 @@
 /* 文献数据：全部来自 PubMed（NCBI E-utilities），字段由 tools/merge_annot.py 生成。
- * 共 534 篇（其中 104 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
+ * 共 535 篇（其中 105 篇为每日自动收录，中文要点取摘要首句，待人工复核）；zh 依据摘要人工/模型标注，摘要无结果时为空字符串。
  * DOI 均经 https://doi.org/ 逐条解析验证（见 work/doi_check.json）。
  */
-window.PAPERS_META = {"last_run": "2027-01-01 10:41"};
+window.PAPERS_META = {"last_run": "2027-01-02 10:40"};
 window.PAPERS = [
  {
   "pmid": "41780485",
@@ -14999,5 +14999,33 @@ window.PAPERS = [
   "auto": true,
   "added": "2027-01-01",
   "doi": "10.1021/acs.est.6c09009"
+ },
+ {
+  "pmid": "43263120",
+  "title": "Reductive dechlorination-driven transformation shifts the ecotoxicological profile of triclosan.",
+  "author1": "Li",
+  "nAuthors": 14,
+  "journal": "Ecotoxicol Environ Saf",
+  "year": 2026,
+  "review": false,
+  "organs": [
+   "he"
+  ],
+  "dirs": [
+   "dv",
+   "bh",
+   "cv"
+  ],
+  "marks": [],
+  "polClass": "emerg",
+  "polName": "新污染物",
+  "gen": "",
+  "stage": [
+   "lar"
+  ],
+  "zh": "【自动收录·待复核】Triclosan (TCS), a biocide frequently detected in aquatic environments, can undergo reductive dechlorination to form dic…",
+  "auto": true,
+  "added": "2027-01-02",
+  "doi": "10.1016/j.ecoenv.2026.121229"
  }
 ];
